@@ -1,0 +1,1 @@
+export { DashboardProfilePage } from './Profile';

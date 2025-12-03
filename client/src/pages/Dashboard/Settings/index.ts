@@ -1,0 +1,1 @@
+export { DashboardSettingsPage } from './Settings';

@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "masters": "Masters",
+    "orders": "Orders",
+    "projects": "Projects",
+    "about": "About Us",
+    "howItWorks": "How It Works",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "auth": {
+    "login": "Log In",
+    "register": "Sign Up",
+    "logout": "Log Out",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "registerAsMaster": "Sign up as a master",
+    "registerAsCustomer": "Sign up as a customer"
+  },
+  "common": {
+    "search": "Search",
+    "searchPlaceholder": "Find a master or service...",
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All",
+    "more": "Details",
+    "viewAll": "View All",
+    "showMore": "Show More",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "error": "An error occurred",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "send": "Send",
+    "back": "Back",
+    "next": "Next",
+    "prev": "Previous",
+    "close": "Close",
+    "from": "from",
+    "to": "to",
+    "currency": "₸",
+    "reviews": "reviews",
+    "orders": "orders",
+    "masters": "masters",
+    "days": "days",
+    "years": "years",
+    "online": "Online",
+    "verified": "Verified",
+    "share": "Share",
+    "favorite": "Add to favorites"
+  },
+  "hero": {
+    "title": "Professional Platform for Furniture Masters",
+    "subtitle": "Connecting the best furniture industry specialists with customers across Kazakhstan",
+    "findMaster": "Find a Master",
+    "becomeMaster": "Become a Master",
+    "mastersCount": "masters",
+    "ordersCount": "completed orders",
+    "citiesCount": "cities"
+  },
+  "categories": {
+    "title": "Service Categories",
+    "subtitle": "Choose the right direction and find a specialist",
+    "viewAll": "All Categories",
+    "korpusnaya": "Cabinet Furniture",
+    "korpusnayaDesc": "Wardrobes, dressers, shelves",
+    "kitchen": "Kitchen Furniture",
+    "kitchenDesc": "Custom kitchens, sets",
+    "soft": "Soft Furniture",
+    "softDesc": "Sofas, armchairs, poufs",
+    "office": "Office Furniture",
+    "officeDesc": "Desks, chairs, reception",
+    "kids": "Children's Furniture",
+    "kidsDesc": "Beds, desks, wardrobes",
+    "restoration": "Restoration",
+    "restorationDesc": "Repair and restoration",
+    "design": "Furniture Design",
+    "designDesc": "3D modeling, blueprints",
+    "assembly": "Assembly & Installation",
+    "assemblyDesc": "Installation and assembly"
+  },
+  "advantages": {
+    "title": "Why Choose ALLIANCE",
+    "verified": {
+      "title": "Verified Masters",
+      "desc": "Every specialist undergoes document verification and qualification check"
+    },
+    "price": {
+      "title": "Fair Prices",
+      "desc": "Transparent pricing without hidden fees"
+    },
+    "quality": {
+      "title": "Quality Guarantee",
+      "desc": "Rating and review system. Payment only after work acceptance"
+    },
+    "communication": {
+      "title": "Direct Communication",
+      "desc": "Communicate with masters directly. Built-in chat and video calls"
+    }
+  },
+  "topMasters": {
+    "title": "Top Masters of the Month",
+    "subtitle": "Top specialists by rating and completed orders",
+    "viewProfile": "View Profile",
+    "viewAll": "All Masters"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Simple process from request to finished result",
+    "step1": {
+      "title": "Describe Your Task",
+      "desc": "Create a request with description, photos and budget"
+    },
+    "step2": {
+      "title": "Get Proposals",
+      "desc": "Masters will respond with prices and deadlines"
+    },
+    "step3": {
+      "title": "Choose a Master",
+      "desc": "Compare offers, review portfolios"
+    },
+    "step4": {
+      "title": "Accept the Work",
+      "desc": "Check quality and pay for the order"
+    },
+    "createOrder": "Create Order",
+    "learnMore": "Learn More"
+  },
+  "portfolio": {
+    "title": "Our Masters' Work",
+    "subtitle": "Real projects completed on the platform",
+    "viewAll": "View All Works"
+  },
+  "statistics": {
+    "title": "ALLIANCE in Numbers",
+    "masters": "Registered Masters",
+    "orders": "Successfully Completed Orders",
+    "satisfaction": "Positive Reviews",
+    "cities": "Cities of Kazakhstan"
+  },
+  "latestOrders": {
+    "title": "New Orders",
+    "subtitle": "Current requests from customers",
+    "respond": "Respond",
+    "responses": "responses",
+    "viewAll": "All Orders"
+  },
+  "testimonials": {
+    "title": "Customer Reviews",
+    "subtitle": "Real stories of collaboration"
+  },
+  "blog": {
+    "title": "Useful Materials",
+    "subtitle": "Articles, tips and furniture industry trends",
+    "readTime": "min read",
+    "viewAll": "All Articles"
+  },
+  "cta": {
+    "title": "Ready to Start?",
+    "forCustomers": "Post your first order and receive proposals from masters",
+    "forMasters": "Join the community of professionals and find orders",
+    "createOrder": "Create Order",
+    "becomeMaster": "Become a Master"
+  },
+  "footer": {
+    "description": "Professional platform for furniture masters",
+    "platform": "Platform",
+    "categories": "Categories",
+    "information": "Information",
+    "contacts": "Contacts",
+    "support": "Support",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "copyright": "© 2024 ALLIANCE. All rights reserved."
+  },
+  "filters": {
+    "city": "City",
+    "allCities": "All cities",
+    "rating": "Rating",
+    "ratingFrom": "4.5 and above",
+    "experience": "Work experience",
+    "price": "Cost of work",
+    "deadline": "Deadlines",
+    "verified": "Verified only",
+    "withReviews": "With reviews",
+    "onlineNow": "Online now",
+    "reset": "Reset"
+  },
+  "sort": {
+    "byRating": "By rating",
+    "byOrders": "By orders",
+    "byReviews": "By reviews",
+    "byDate": "By date",
+    "byPriceAsc": "Cheapest first",
+    "byPriceDesc": "Expensive first"
+  }
+}

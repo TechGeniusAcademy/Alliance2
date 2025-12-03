@@ -1,0 +1,10 @@
+export { DashboardLayout } from './Dashboard';
+export { DashboardOverviewPage } from './Overview';
+export { DashboardProfilePage } from './Profile';
+export { DashboardPortfolioPage } from './Portfolio';
+export { DashboardOrdersPage } from './Orders';
+export { DashboardMessagesPage } from './Messages';
+export { DashboardReviewsPage } from './Reviews';
+export { DashboardStatisticsPage } from './Statistics';
+export { DashboardFinancesPage } from './Finances';
+export { DashboardSettingsPage } from './Settings';

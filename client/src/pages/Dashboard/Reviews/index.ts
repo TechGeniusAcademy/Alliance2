@@ -1,0 +1,1 @@
+export { DashboardReviewsPage } from './Reviews';

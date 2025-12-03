@@ -1,0 +1,1 @@
+export { DashboardOrdersPage } from './Orders';
